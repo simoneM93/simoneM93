@@ -48,17 +48,18 @@ I specialize in building clean, maintainable full-stack solutions — from robus
 
 ---
 
-## 📦 Open Source NuGet Packages
-
-A set of lightweight, DI-ready toolkits for the .NET ecosystem:
-
+## 📦 Open source NuGet packages
+ 
+A set of lightweight, DI-ready toolkits for the .NET ecosystem — designed to work together and eliminate boilerplate in every ASP.NET Core project:
+ 
 | Package | Description | NuGet |
 |---|---|---|
 | [AspNetCoreAuthKit](https://github.com/simoneM93/AspNetCoreAuthKit) | JWT, API Key, Refresh Tokens & dynamic claim policies | [![NuGet](https://img.shields.io/nuget/v/AspNetCoreAuthKit.svg)](https://www.nuget.org/packages/AspNetCoreAuthKit) |
+| [AspNetCoreResponseKit](https://github.com/simoneM93/AspNetCoreResponseKit) | Standardized API responses, global exception handling & smart factories | [![NuGet](https://img.shields.io/nuget/v/AspNetCoreResponseKit.svg)](https://www.nuget.org/packages/AspNetCoreResponseKit) |
 | [AspNetCoreHttpKit](https://github.com/simoneM93/AspNetCoreHttpKit) | Typed HTTP client with result pattern & StructLog integration | [![NuGet](https://img.shields.io/nuget/v/AspNetCoreHttpKit.svg)](https://www.nuget.org/packages/AspNetCoreHttpKit) |
 | [AspNetCoreCacheKit](https://github.com/simoneM93/AspNetCoreCacheKit) | Group-based caching with per-entry & per-group duration | [![NuGet](https://img.shields.io/nuget/v/AspNetCoreCacheKit.svg)](https://www.nuget.org/packages/AspNetCoreCacheKit) |
 | [StructLog](https://github.com/simoneM93/StructLog) | Structured logging with EventCode support & custom enrichers | [![NuGet](https://img.shields.io/nuget/v/StructLog.svg)](https://www.nuget.org/packages/StructLog) |
-
+ 
 ---
 
 ## 🌟 What Sets Me Apart
